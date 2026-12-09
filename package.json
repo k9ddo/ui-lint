@@ -1,0 +1,26 @@
+{
+  "name": "ui-lint",
+  "version": "1.0.0",
+  "description": "Design engineering QA CLI and AI agent skill for Next.js, React, and Tailwind CSS.",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "ui-lint": "./bin/ui-lint.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "design-engineering",
+    "a11y",
+    "tailwindcss",
+    "nextjs",
+    "ai-skills",
+    "linter",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
